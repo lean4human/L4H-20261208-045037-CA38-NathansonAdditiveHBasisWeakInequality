@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "let $hA$ be the set of sums of exactly $h$ elements of $A$, with repetitions allowed.",
+      "id": "exact-sumset",
+      "lean_fragment": "i ≤ n → (i : ℤ) ∈ h • A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If $0\\in hA$, let $\\ell_h(A)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hA$.",
+      "id": "signed-endpoint",
+      "lean_fragment": "sSup {n : ℕ | ∀ i : ℕ, i ≤ n → (i : ℤ) ∈ h • A}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let $n_h^{\\flat}(k)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hB$ for some $k$-element set $B$ of nonnegative integers.",
+      "id": "nonnegative-benchmark",
+      "lean_fragment": "sSup {n : ℕ | ∃ B : Finset ℕ, B.card = k ∧ ∀ i : ℕ, i ≤ n → i ∈ h • B}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For all integers $h\\ge2$ and $k\\ge2$, does every $k$-element set $A\\subseteq\\mathbb Z$ with $\\min A<0$ and $0\\in hA$ satisfy the following weak inequality?",
+      "id": "domain-and-comparison",
+      "lean_fragment": "∀ h k : ℕ, 2 ≤ h → 2 ≤ k → ∀ A : Finset ℤ, A.card = k →\n    (∃ a ∈ A, a < 0) → (0 : ℤ) ∈ h • A →\n      NathansonWeakBasis.segmentLength h A ≤ NathansonWeakBasis.nonnegativeMaximum h k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
+  "reading": {
+    "en": {
+      "contribution": "The registered Lean proposition expresses the full weak comparison in Problem 12(1) on the domain where the signed endpoint is defined.",
+      "credit": "Melvyn B. Nathanson posed the comparison in arXiv:2605.26425v1, §2, Problem 5(1) (2026); it appears as v2 Problem 7(1) and v3 Problem 12(1). Ronald Alter and Jeffrey A. Barnett (1980), p. 209 and Table 1, report A. Henrici’s eleven-element signed example with endpoint 48 and give the nonnegative maximum 46. The manuscript’s TrureTuring reference separately certifies a requester-supplied four-element witness at h = 8.",
+      "motivation": "The question asks whether negative generators can extend the initial interval covered by exact h-fold sums at fixed h and k.",
+      "statement": "For a finite set $A\\subseteq\\mathbb Z$ and a positive integer $h$, let $hA$ be the set of sums of exactly $h$ elements of $A$, with repetitions allowed. Write $[0,n]$ for the integers from $0$ through $n$. If $0\\in hA$, let $\\ell_h(A)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hA$. Let $n_h^{\\flat}(k)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hB$ for some $k$-element set $B$ of nonnegative integers.\n\nFor all integers $h\\ge2$ and $k\\ge2$, does every $k$-element set $A\\subseteq\\mathbb Z$ with $\\min A<0$ and $0\\in hA$ satisfy the following weak inequality?\n\n$$\\ell_h(A)\\le n_h^{\\flat}(k)$$",
+      "title": "Nathanson’s Problem 12(1) on the weak inequality for additive h-bases"
+    },
+    "zh": {
+      "contribution": "冻结 Lean 命题在含负数的集合的初始端点有定义时，表达第 12(1) 题的全称弱不等式。",
+      "credit": "Melvyn B. Nathanson 于 2026 年在 arXiv:2605.26425v1 第 2 节第 5(1) 题提出这一比较，后在 v2 编为第 7(1) 题、v3 编为第 12(1) 题。Ronald Alter 与 Jeffrey A. Barnett 的 1980 年论文第 209 页及表 1 转录 A. Henrici 的含负数十一元反例，端点为 48，对应非负极值为 46。TrureTuring 引文另行形式化核实请求者提供的 h = 8 四元反例。",
+      "motivation": "在和数项数与生成元数目固定时，原题问使用负生成元能否让和集覆盖更长的初始区间。",
+      "statement": "设 $A\\subseteq\\mathbb Z$ 为有限集，$h$ 为正整数。用 $hA$ 表示恰好取 $h$ 个 $A$ 的元素相加得到的和集，允许重复取同一元素。用 $[0,n]$ 表示从 $0$ 到 $n$ 的所有整数。若 $0\\in hA$，用 $\\ell_h(A)$ 表示满足 $[0,n]\\subseteq hA$ 的最大非负整数 $n$。用 $n_h^{\\flat}(k)$ 表示使某个恰含 $k$ 个非负整数的集合 $B$ 满足 $[0,n]\\subseteq hB$ 的最大非负整数 $n$。\n\n对任意整数 $h\\ge2$、$k\\ge2$，每个恰含 $k$ 个整数且满足 $\\min A<0$、$0\\in hA$ 的集合 $A$ 是否都满足下列弱不等式？\n\n$$\\ell_h(A)\\le n_h^{\\flat}(k)$$",
+      "title": "Nathanson 关于加性 h 基的弱不等式（第 12 题第 1 问）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-045037-CA38-NathansonAdditiveHBasisWeakInequality",
+  "review_scope": {
+    "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+    "correspondence": {
+      "conclusion": "For every admissible h, k and A, the left endpoint is at most the nonnegative maximum for the same h and k.",
+      "correspondence": "The hypotheses make min A exist and min A < 0 equivalent to existence of a negative element. Using 0 ∈ hA makes the partial endpoint in §2 defined. The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+      "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+      "hypotheses": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+      "reviewer": "site-review-X_zFlfA5Y4Enf0cpXjAxgKPpiubvmi0z4YcOfUB6xTI",
+      "scope": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval.",
+      "source_statement": "Melvyn B. Nathanson, arXiv:2605.26425v3, §3, Problem 12(1), printed p. 9."
+    },
+    "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+    "domains": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+    "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+    "preparer": "site-publication-ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
+    "reviewer": "site-review-X_zFlfA5Y4Enf0cpXjAxgKPpiubvmi0z4YcOfUB6xTI",
+    "source_sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1",
+    "target_digest": "64ca4fa45df0245a0c9e935f80a52f637d294d6abfe06e39bcc5c091338f6ad5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Melvyn B. Nathanson"
+    ],
+    "locator": "Melvyn B. Nathanson, Problems in additive number theory, VII: The structure of additive h-bases for n, arXiv:2605.26425v3 (2026), §3, Problem 12(1), p. 9. Definitions in §2, p. 2, and §3, pp. 7–8.",
+    "path": "README.md",
+    "prior_credit": "Melvyn B. Nathanson posed the weak comparison as Problem 5(1) in arXiv:2605.26425v1 (2026) and numbered it 7(1) in v2 and 12(1) in v3. A. Henrici’s signed eleven-element example, attributed to his 1965 dissertation and reproduced by Ronald Alter and Jeffrey A. Barnett in 1980 (p. 209), reaches 48 with two terms. Their Table 1 gives 46 for ten positive denominations and at most two stamps. Adjoining zero converts this to the exact two-term nonnegative benchmark with eleven generators, so the published data imply a negative answer to the universal question. The separately sourced TrureTuring Lean certificate uses a requester-supplied four-element witness at h = 8 and verifies endpoints 99 and 89. The value 89 is also listed by Alter and Barnett and by M. F. Challis. Van Doorn, Monticone and Nathanson prove the weak comparison for three-element sets for every positive h.",
+    "revision": "ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
+    "sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1"
+  },
+  "source_digest": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1",
+  "sources": {
+    "README.md": {
+      "sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Group.Pointwise.Finset.Basic\nimport Mathlib.Order.Lattice.Nat\n\nopen scoped Pointwise\n\n/-- The largest endpoint of an initial segment contained in the exact h-fold sumset. -/\nnoncomputable def NathansonWeakBasis.segmentLength (h : ℕ) (A : Finset ℤ) : ℕ :=\n  sSup {n : ℕ | ∀ i : ℕ, i ≤ n → (i : ℤ) ∈ h • A}\n\n/-- The largest endpoint obtainable by a k-element set of nonnegative integers. -/\nnoncomputable def NathansonWeakBasis.nonnegativeMaximum (h k : ℕ) : ℕ :=\n  sSup {n : ℕ | ∃ B : Finset ℕ, B.card = k ∧ ∀ i : ℕ, i ≤ n → i ∈ h • B}\n\n/-- Nathanson, arXiv:2605.26425v3, Problem 12(1), on the domain of the endpoint. -/\ndef wishpool_target_prop : Prop :=\n  ∀ h k : ℕ, 2 ≤ h → 2 ≤ k → ∀ A : Finset ℤ, A.card = k →\n    (∃ a ∈ A, a < 0) → (0 : ℤ) ∈ h • A →\n      NathansonWeakBasis.segmentLength h A ≤ NathansonWeakBasis.nonnegativeMaximum h k\n",
+    "state": "preparing",
+    "target_digest": "64ca4fa45df0245a0c9e935f80a52f637d294d6abfe06e39bcc5c091338f6ad5"
+  },
+  "target_id": "proposition"
+}
