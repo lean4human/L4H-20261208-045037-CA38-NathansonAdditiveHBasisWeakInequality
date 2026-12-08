@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+      "clause": "exact-sumset",
+      "conclusion": "For every natural i at most n, the cast of i belongs to the exact h-fold sumset.",
+      "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+      "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+      "hypotheses": "At least one generator is negative and zero is in the signed sumset. B has exactly k nonnegative generators.",
+      "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+      "quantifiers": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+      "scope_and_credit": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval. Melvyn B. Nathanson posed the comparison in arXiv:2605.26425v1, §2, Problem 5(1) (2026); it appears as v2 Problem 7(1) and v3 Problem 12(1). Ronald Alter and Jeffrey A. Barnett (1980), p. 209 and Table 1, report A. Henrici’s eleven-element signed example with endpoint 48 and give the nonnegative maximum 46. The manuscript’s TrureTuring reference separately certifies a requester-supplied four-element witness at h = 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+      "clause": "signed-endpoint",
+      "conclusion": "The signed endpoint is the attained maximum of the covered initial intervals.",
+      "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+      "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+      "hypotheses": "At least one generator is negative and zero is in the signed sumset. B has exactly k nonnegative generators.",
+      "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+      "quantifiers": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+      "scope_and_credit": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval. Melvyn B. Nathanson posed the comparison in arXiv:2605.26425v1, §2, Problem 5(1) (2026); it appears as v2 Problem 7(1) and v3 Problem 12(1). Ronald Alter and Jeffrey A. Barnett (1980), p. 209 and Table 1, report A. Henrici’s eleven-element signed example with endpoint 48 and give the nonnegative maximum 46. The manuscript’s TrureTuring reference separately certifies a requester-supplied four-element witness at h = 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+      "clause": "nonnegative-benchmark",
+      "conclusion": "The maximum ranges over all nonnegative sets of exact cardinality k.",
+      "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+      "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+      "hypotheses": "At least one generator is negative and zero is in the signed sumset. B has exactly k nonnegative generators.",
+      "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+      "quantifiers": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+      "scope_and_credit": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval. Melvyn B. Nathanson posed the comparison in arXiv:2605.26425v1, §2, Problem 5(1) (2026); it appears as v2 Problem 7(1) and v3 Problem 12(1). Ronald Alter and Jeffrey A. Barnett (1980), p. 209 and Table 1, report A. Henrici’s eleven-element signed example with endpoint 48 and give the nonnegative maximum 46. The manuscript’s TrureTuring reference separately certifies a requester-supplied four-element witness at h = 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+      "clause": "domain-and-comparison",
+      "conclusion": "For every admissible h, k and A, the left endpoint is at most the nonnegative maximum for the same h and k.",
+      "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+      "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+      "hypotheses": "At least one generator is negative and zero is in the signed sumset. B has exactly k nonnegative generators.",
+      "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+      "quantifiers": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+      "scope_and_credit": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval. Melvyn B. Nathanson posed the comparison in arXiv:2605.26425v1, §2, Problem 5(1) (2026); it appears as v2 Problem 7(1) and v3 Problem 12(1). Ronald Alter and Jeffrey A. Barnett (1980), p. 209 and Table 1, report A. Henrici’s eleven-element signed example with endpoint 48 and give the nonnegative maximum 46. The manuscript’s TrureTuring reference separately certifies a requester-supplied four-element witness at h = 8.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "13a29f5f51db9a2be7f0ef26fb79c5a12d0ebc54bfd7286a186df94563f423bb",
+  "repository": "lean4human/L4H-20261208-045037-CA38-NathansonAdditiveHBasisWeakInequality",
+  "reviewer_operation": "site-review-X_zFlfA5Y4Enf0cpXjAxgKPpiubvmi0z4YcOfUB6xTI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two portal language versions and the frozen Lean proposition agree with v3 Problem 12(1) using §2 and §3. The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset. The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers. The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima. The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval.",
+  "source_digest": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "这一比较问的是，在生成元数目固定时，允许取负数作加数能否延长由恰好 h 项的和覆盖的初始区间。"
         }
       },
+      "review": {
+        "boundary_cases": "The lower endpoints h=2 and k=2 are included. If 0 is the sole covered initial interval point, the signed endpoint is zero. When 0 is absent, the source endpoint is undefined and the target imposes no comparison.",
+        "correspondence": {
+          "conclusion": "For every admissible h, k and A, the left endpoint is at most the nonnegative maximum for the same h and k.",
+          "correspondence": "The hypotheses make min A exist and min A < 0 equivalent to existence of a negative element. Using 0 ∈ hA makes the partial endpoint in §2 defined. The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+          "definitions": "The pointwise additive nsmul of a finset is its exact iterated sumset, allowing repetitions. The left supremum takes the largest n with every integer from 0 to n in hA. The right supremum maximizes the same endpoint over k-element finsets of natural numbers.",
+          "hypotheses": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+          "reviewer": "site-review-X_zFlfA5Y4Enf0cpXjAxgKPpiubvmi0z4YcOfUB6xTI",
+          "scope": "The weak inequality is the entire first subquestion. Part (2) asks for strict inequality. An equality counterexample applies to part (2). A strict excess also refutes part (1). The target does not ask for the unrestricted signed maximum or an arbitrary-start interval.",
+          "source_statement": "Melvyn B. Nathanson, arXiv:2605.26425v3, §3, Problem 12(1), printed p. 9."
+        },
+        "dependencies": "Nathanson arXiv:2605.26425v3, §2 pp. 2–3 for sumsets and the endpoint, and §3 pp. 7–9 for the benchmark and comparison. Lean uses Mathlib's pointwise Finset addition and natural number supremum.",
+        "domains": "The universal quantifiers are over natural h and k with h, k ≥ 2 and a k-element finite set of integers A. A has a negative element, and 0 belongs to its h-fold sumset.",
+        "evidence": {
+          "audit_sha256": "c64a07b706822d9d5776555fb2729a8b67e050a9d74b568f50faf94573a73253",
+          "owner_pull_request": 1,
+          "proposal_sha256": "13a29f5f51db9a2be7f0ef26fb79c5a12d0ebc54bfd7286a186df94563f423bb"
+        },
+        "nonvacuity": "The signed endpoint set contains zero by hypothesis. The nonnegative endpoint set contains zero by taking B={0,...,k−1}. Every interval [0,n] uses n+1 distinct sums and there are at most k^h ordered summand tuples, so both suprema are attained maxima.",
+        "preparer": "site-publication-ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
+        "reviewer": "site-review-X_zFlfA5Y4Enf0cpXjAxgKPpiubvmi0z4YcOfUB6xTI",
+        "source_sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1",
+        "target_digest": "64ca4fa45df0245a0c9e935f80a52f637d294d6abfe06e39bcc5c091338f6ad5"
+      },
       "source": {
         "authors": [
           "Melvyn B. Nathanson"
@@ -34,7 +58,7 @@
         "revision": "ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
         "sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "64ca4fa45df0245a0c9e935f80a52f637d294d6abfe06e39bcc5c091338f6ad5"
     }
   }
