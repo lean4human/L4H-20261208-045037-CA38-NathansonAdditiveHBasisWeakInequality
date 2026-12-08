@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-045037-CA38-NathansonAdditiveHBasisWeakInequality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a finite set $A\\subseteq\\mathbb Z$ and a positive integer $h$, let $hA$ be the set of sums of exactly $h$ elements of $A$, with repetitions allowed. Write $[0,n]$ for the integers from $0$ through $n$. If $0\\in hA$, let $\\ell_h(A)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hA$. Let $n_h^{\\flat}(k)$ be the largest nonnegative integer $n$ with $[0,n]\\subseteq hB$ for some $k$-element set $B$ of nonnegative integers.\n\nFor all integers $h\\ge2$ and $k\\ge2$, does every $k$-element set $A\\subseteq\\mathbb Z$ with $\\min A<0$ and $0\\in hA$ satisfy the following weak inequality?\n\n$$\\ell_h(A)\\le n_h^{\\flat}(k)$$",
+          "title": "Nathanson’s Problem 12(1) on the weak inequality for additive h-bases",
+          "value": "The comparison asks whether allowing negative summands can extend the initial interval covered by exact h-fold sums when the number of generators is fixed."
+        },
+        "zh": {
+          "statement": "设 $A\\subseteq\\mathbb Z$ 为有限集，$h$ 为正整数。用 $hA$ 表示恰好取 $h$ 个 $A$ 的元素相加得到的和集，允许重复取同一元素。用 $[0,n]$ 表示从 $0$ 到 $n$ 的所有整数。若 $0\\in hA$，用 $\\ell_h(A)$ 表示满足 $[0,n]\\subseteq hA$ 的最大非负整数 $n$。用 $n_h^{\\flat}(k)$ 表示使某个恰含 $k$ 个非负整数的集合 $B$ 满足 $[0,n]\\subseteq hB$ 的最大非负整数 $n$。\n\n对任意整数 $h\\ge2$、$k\\ge2$，每个恰含 $k$ 个整数且满足 $\\min A<0$、$0\\in hA$ 的集合 $A$ 是否都满足下列弱不等式？\n\n$$\\ell_h(A)\\le n_h^{\\flat}(k)$$",
+          "title": "Nathanson 关于加性 h 基的弱不等式（第 12 题第 1 问）",
+          "value": "这一比较问的是，在生成元数目固定时，允许取负数作加数能否延长由恰好 h 项的和覆盖的初始区间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Melvyn B. Nathanson, Problems in additive number theory, VII: The structure of additive h-bases for n, arXiv:2605.26425v3 (2026), §3, Problem 12(1), p. 9. Definitions in §2, p. 2, and §3, pp. 7–8.",
+        "path": "README.md",
+        "prior_credit": "Melvyn B. Nathanson posed the weak comparison as Problem 5(1) in arXiv:2605.26425v1 (2026) and numbered it 7(1) in v2 and 12(1) in v3. A. Henrici’s signed eleven-element example, attributed to his 1965 dissertation and reproduced by Ronald Alter and Jeffrey A. Barnett in 1980 (p. 209), reaches 48 with two terms. Their Table 1 gives 46 for ten positive denominations and at most two stamps. Adjoining zero converts this to the exact two-term nonnegative benchmark with eleven generators, so the published data imply a negative answer to the universal question. The separately sourced TrureTuring Lean certificate uses a requester-supplied four-element witness at h = 8 and verifies endpoints 99 and 89. The value 89 is also listed by Alter and Barnett and by M. F. Challis. Van Doorn, Monticone and Nathanson prove the weak comparison for three-element sets for every positive h.",
+        "revision": "ce7f8607e2c38ffd4d9670671ae71d74f3dd8c6d",
+        "sha256": "fba4bd6b9d129437dff8643ac10dceb10cc2064f049796cd158e51e564db9ef1"
+      },
+      "state": "preparing",
+      "target_digest": "64ca4fa45df0245a0c9e935f80a52f637d294d6abfe06e39bcc5c091338f6ad5"
+    }
+  }
 }
